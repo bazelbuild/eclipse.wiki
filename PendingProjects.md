@@ -1,5 +1,6 @@
 # List of pending projects
 
+__note__: There is also documentation (creating a real web site) that would welcome a owner [#45](https://github.com/bazelbuild/e4b/issues/45).
 
 ## Looking for owners
 
