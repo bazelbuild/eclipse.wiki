@@ -7,6 +7,7 @@ __note__: There is also documentation (creating a real web site) that would welc
 Small (suitable for a month student project):
 - Possibility to reconfigure the eclipse view [#4](https://github.com/bazelbuild/e4b/issues/4)
 - Command launcher to launch test from Eclipse, correctly adding the eclipse debugger to the JVM but also to run binaries from Eclipse [#42](https://github.com/bazelbuild/e4b/issues/42)
+- Make the skylark support for building eclipse feature configurable and compatible with e4b [#48](https://github.com/bazelbuild/e4b/issues/48) (this includes some low hanging fruits and some more long term projects)
 
 Medium:
 - Skylark editor with Xtext [#41](https://github.com/bazelbuild/e4b/issues/41)
