@@ -26,10 +26,13 @@ the one above, the
 
 ## Code reviews
 
-**All submissions, including submissions by project members, require review.**
+* **All submissions, including submissions by project members, require review.**
+* You can send contribution through Github Pull requests. Ping [__damienmg__](https://github.com/damienmg) for review.
+* Make sure all contributions are sufficiently tested and build with bazel (i.e. make sure `bazel test ...` passes all tests).
 
-You can send contribution through Github Pull requests.
+## How to develop e4b?
 
-Make sure all contributions are sufficiently tested and build with bazel (i.e. make sure `bazel test ...` passes all tests).
+The eclipse build with Bazel but the `com.google.devtools.bazel.e4b` plugins is an Eclipse project and can be open with Eclipse PDE directly.
 
-The `com.google.devtools.bazel.e4b` plugins is an Eclipse project and can be open with Eclipse PDE directly.
+If you want to get started you can see the list of low hanging fruits [here](https://github.com/bazelbuild/e4b/labels/Low%20hanging%20fruit). If you want, you can also contribute to [more serious projects](PendingProjects)
+
