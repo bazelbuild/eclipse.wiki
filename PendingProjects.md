@@ -1,13 +1,20 @@
 # List of pending projects
 
+
 ## Looking for owners
 
-- Command launcher to launch test from Eclipse, correctly adding the eclipse debugger to the JVM but also to run binaries from Eclipse.
-- Skylark editor with Xtext.
-- Improve testings by adding end to end tests
-- Support C++ -- Eclipse CDT
+Small (suitable for a month student project):
+- Possibility to reconfigure the eclipse view [#4](https://github.com/bazelbuild/e4b/issues/4)
+- Command launcher to launch test from Eclipse, correctly adding the eclipse debugger to the JVM but also to run binaries from Eclipse [#42](https://github.com/bazelbuild/e4b/issues/42)
+
+Medium:
+- Skylark editor with Xtext [#41](https://github.com/bazelbuild/e4b/issues/41)
+- Improve testings by adding end to end tests [#40](https://github.com/bazelbuild/e4b/issues/40)
+
+Long:
+- Support C++ - Eclipse CDT [#21](https://github.com/bazelbuild/e4b/issues/21)
 
 ## Owned
 
-- Support for BUILD files (owner to be confirmed)
-- Support for loading IntelliJ with Bazel project views ([damienmg](https://github.com/damienmg))
+- Support for BUILD files [#43](https://github.com/bazelbuild/e4b/issues/43) (owner to be confirmed)
+- Support for loading IntelliJ with Bazel project views [#44](https://github.com/bazelbuild/e4b/issues/44)
