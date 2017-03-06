@@ -32,7 +32,13 @@ the one above, the
 
 ## How to develop e4b?
 
-The eclipse build with Bazel but the `com.google.devtools.bazel.e4b` plugins is an Eclipse project and can be open with Eclipse PDE directly.
+The eclipse build with Bazel but the `com.google.devtools.bazel.e4b` plugins is an Eclipse project and can be open with [Eclipse PDE](http://www.eclipse.org/pde/) directly. So opening the plugin in Eclipse step by step is:
+
+- Git clone the e4b repository.
+- Open [Eclipse PDE](http://www.eclipse.org/pde/) and go to File/Import...
+- Select "Existing Projects into Workspace"
+- In the new window select the directory where you cloned e4b, you should see a `com.google.devtools.bazel.e4b` project, select it and click "Finish"
+
+## What to contribute?
 
 If you want to get started you can see the list of low hanging fruits [here](https://github.com/bazelbuild/e4b/labels/Low%20hanging%20fruit). If you want, you can also contribute to [more serious projects](PendingProjects)
-
